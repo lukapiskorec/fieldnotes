@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# All PDF files in the manuals directory
+manuals/*.pdf
